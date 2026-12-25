@@ -45,8 +45,9 @@ class EmployeeDAOImpl implements EmployeeDAO
 					break;
 				}
 			}
-			catch (SQLException e1){
-				e1.printStackTrace();
+			catch (SQLException e1) {
+				System.out.println("Insert failed: " + e1.getMessage());
+				break;
 			}
 		}
 		

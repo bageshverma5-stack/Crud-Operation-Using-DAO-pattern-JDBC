@@ -1,6 +1,6 @@
 import java.util.List;
 import java.util.Scanner;
-public class DaoPattern {
+public class Main {
     public static void main(String[] args) {
         EmployeeDAO dao = new EmployeeDAOImpl();
 		
